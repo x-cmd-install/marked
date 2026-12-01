@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/markedjs/marked/releases/456248254",
-  "assets_url": "https://api.github.com/repos/markedjs/marked/releases/456248254/assets",
-  "upload_url": "https://uploads.github.com/repos/markedjs/marked/releases/456248254/assets{?name,label}",
-  "html_url": "https://github.com/markedjs/marked/releases/tag/v18.3.0",
-  "id": 456248254,
+  "url": "https://api.github.com/repos/markedjs/marked/releases/463679612",
+  "assets_url": "https://api.github.com/repos/markedjs/marked/releases/463679612/assets",
+  "upload_url": "https://uploads.github.com/repos/markedjs/marked/releases/463679612/assets{?name,label}",
+  "html_url": "https://github.com/markedjs/marked/releases/tag/v18.4.0",
+  "id": 463679612,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,32 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAB_9w84bMcu-",
-  "tag_name": "v18.3.0",
+  "node_id": "RE_kwDOAB_9w84bozB8",
+  "tag_name": "v18.4.0",
   "target_commitish": "master",
-  "name": "v18.3.0",
+  "name": "v18.4.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-24T02:51:15Z",
-  "updated_at": "2026-11-24T02:51:23Z",
-  "published_at": "2026-11-24T02:51:23Z",
+  "created_at": "2026-11-30T17:03:33Z",
+  "updated_at": "2026-11-30T17:03:42Z",
+  "published_at": "2026-11-30T17:03:42Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/markedjs/marked/tarball/v18.3.0",
-  "zipball_url": "https://api.github.com/repos/markedjs/marked/zipball/v18.3.0",
-  "body": "# [18.3.0](https://github.com/markedjs/marked/compare/v18.2.1...v18.3.0) (2026-11-24)\n\n\n### Bug Fixes\n\n* allow trailing tabs after closing code fences ([#4241](https://github.com/markedjs/marked/issues/4241)) ([1e11902](https://github.com/markedjs/marked/commit/1e1190241b4a8f16d6bfa232e183f581eb617964))\n* avoid quadratic scan on adjacent inline links ([#4274](https://github.com/markedjs/marked/issues/4274)) ([f5ffd22](https://github.com/markedjs/marked/commit/f5ffd221ba5fc7f077d867ac2fc3f7a06855da94))\n* avoid quadratic time on long local part before @ in GFM text ([#4225](https://github.com/markedjs/marked/issues/4225)) ([c6b22e8](https://github.com/markedjs/marked/commit/c6b22e89baca9dfa4ed074380a511781e1c35e4a))\n* check own properties on extensions.renderers in Parser ([#4271](https://github.com/markedjs/marked/issues/4271)) ([c572307](https://github.com/markedjs/marked/commit/c57230757e32a2b27c4bc75b1274b25e379fd465))\n* honor the CLI end-of-options marker ([#4230](https://github.com/markedjs/marked/issues/4230)) ([a1ddc72](https://github.com/markedjs/marked/commit/a1ddc722e797b8315a56ea2ab66043da294364af))\n* keep an indented code block after a list item paragraph ([#4198](https://github.com/markedjs/marked/issues/4198)) ([b9e3824](https://github.com/markedjs/marked/commit/b9e3824233a381aa476ae9a9d9c4827fb25c601c))\n* preserve literal entities in image alt text ([#4232](https://github.com/markedjs/marked/issues/4232)) ([04f1c6e](https://github.com/markedjs/marked/commit/04f1c6e5189076d38b00d41acf9bff235532123a))\n* reject CLI options missing their values ([#4261](https://github.com/markedjs/marked/issues/4261)) ([502e658](https://github.com/markedjs/marked/commit/502e658115a8db1aec6157c2560cde913b78c4f6))\n* skip missing optional childTokens properties in walkTokens ([#4262](https://github.com/markedjs/marked/issues/4262)) ([283f74f](https://github.com/markedjs/marked/commit/283f74f24bc6df1c39c4b2a74ef923a68752e6e5))\n* wait for CLI error output before exiting ([#4263](https://github.com/markedjs/marked/issues/4263)) ([6c2a5ab](https://github.com/markedjs/marked/commit/6c2a5ab48d475d66adb19d2909929a6447130c52))\n\n\n### Features\n\n* add inBlockquote to lexer state ([#4222](https://github.com/markedjs/marked/issues/4222)) ([201bfce](https://github.com/markedjs/marked/commit/201bfce495e6e57be6f2c91e822e65f33a546040)), closes [#4184](https://github.com/markedjs/marked/issues/4184) [#4221](https://github.com/markedjs/marked/issues/4221)\n\n\n### Performance Improvements\n\n* avoid scanning table bodies for header-only decisions ([#4213](https://github.com/markedjs/marked/issues/4213)) ([a0925cc](https://github.com/markedjs/marked/commit/a0925cca0227082e83feb2461115fbef1a30ecca))\n* skip paragraph lookahead for initial quoted code ([#4233](https://github.com/markedjs/marked/issues/4233)) ([171f177](https://github.com/markedjs/marked/commit/171f177a42f09d4812c68b045c3bb50122f6b2aa))\n\n\n\n"
+  "tarball_url": "https://api.github.com/repos/markedjs/marked/tarball/v18.4.0",
+  "zipball_url": "https://api.github.com/repos/markedjs/marked/zipball/v18.4.0",
+  "body": "# [18.4.0](https://github.com/markedjs/marked/compare/v18.3.0...v18.4.0) (2026-11-30)\n\n\n### Bug Fixes\n\n* allow lazy continuation after a list item with four spaces after the marker ([#4270](https://github.com/markedjs/marked/issues/4270)) ([4a8402d](https://github.com/markedjs/marked/commit/4a8402d751fcf1220761709dd56b0c7c683e4bca))\n* allow zero-padded ordered lists starting at 1 to interrupt paragraphs ([#4291](https://github.com/markedjs/marked/issues/4291)) ([8193cf0](https://github.com/markedjs/marked/commit/8193cf0e58d694b5b1776f8da853083ed5628bde))\n* don't treat a backtick fence with a backtick in its info string as a fence opener ([#4268](https://github.com/markedjs/marked/issues/4268)) ([9fb076a](https://github.com/markedjs/marked/commit/9fb076a4619d49b57cb31bc4b5bd0c1bc8f27504))\n* ignore undefined renderer, tokenizer, hooks, and extension methods in use() ([#4266](https://github.com/markedjs/marked/issues/4266)) ([7916f9f](https://github.com/markedjs/marked/commit/7916f9fd7ece3f66e56fe0636a37edf8321c07fd))\n* keep --option=value values attached to their option and check own defaults in CLI ([#4265](https://github.com/markedjs/marked/issues/4265)) ([dd9fbbe](https://github.com/markedjs/marked/commit/dd9fbbe8e4e0b839f3bf0b534660fbfafe3bc320))\n* keep strong after a word when it contains emphasis ([#4285](https://github.com/markedjs/marked/issues/4285)) ([52ebce7](https://github.com/markedjs/marked/commit/52ebce7c07d487f6b5a483b95520663df03fd86b))\n* keep text after a nested list tight inside a list item ([#4269](https://github.com/markedjs/marked/issues/4269)) ([b1e75d6](https://github.com/markedjs/marked/commit/b1e75d66b39f4800623e70a47dd33e0444d70b1a))\n* keep Unicode-only content lines in setext headings ([#4251](https://github.com/markedjs/marked/issues/4251)) ([6d51a1b](https://github.com/markedjs/marked/commit/6d51a1b6759b259672cbc94e0d3a2c0178670b56))\n* normalize line endings for inline parsing ([#4283](https://github.com/markedjs/marked/issues/4283)) ([f3bfaf6](https://github.com/markedjs/marked/commit/f3bfaf66998a6f0ba46624ca165e4c8d9bc190fa))\n* normalize non-Error extension failures ([#4147](https://github.com/markedjs/marked/issues/4147)) ([aff65af](https://github.com/markedjs/marked/commit/aff65afaf7c3259d6dcdf544a64d29f181ad4fb6))\n* preserve distinct internal whitespace in reference labels ([#4259](https://github.com/markedjs/marked/issues/4259)) ([d46a17d](https://github.com/markedjs/marked/commit/d46a17d4ff1b0514bb2a7f39ebc9256bdf04cb4a))\n* preserve lexer state when re-lexing quoted list continuations ([#4290](https://github.com/markedjs/marked/issues/4290)) ([9a826dc](https://github.com/markedjs/marked/commit/9a826dc0797e7a635ac97ef440229bed7bfb6b1c))\n* preserve literal entities in image alt autolinks ([#4275](https://github.com/markedjs/marked/issues/4275)) ([8e298c1](https://github.com/markedjs/marked/commit/8e298c1d2f0523762e94162d27427dcae7a16336))\n* preserve non-ASCII whitespace in code info metadata ([#4245](https://github.com/markedjs/marked/issues/4245)) ([efaf4db](https://github.com/markedjs/marked/commit/efaf4dbfd8be85cde648a4ab6ac2f57acf8b179f))\n* preserve outdented markers as text in nested lists ([#4264](https://github.com/markedjs/marked/issues/4264)) ([1be01d7](https://github.com/markedjs/marked/commit/1be01d7ceb2f174ebf8808a6ddd714176d8a97cf))\n* preserve Unicode whitespace in inline link destinations ([#4249](https://github.com/markedjs/marked/issues/4249)) ([fe0d349](https://github.com/markedjs/marked/commit/fe0d3496e940442f7df964e28030034512cb050f))\n* strip indentation from tilde fence contents ([#4281](https://github.com/markedjs/marked/issues/4281)) ([393e1dc](https://github.com/markedjs/marked/commit/393e1dc2acc2f8a28a0a685d51ef0838327fec86))\n\n\n### Features\n\n* parameterize renderer and parser return types ([#4277](https://github.com/markedjs/marked/issues/4277)) ([1038c7c](https://github.com/markedjs/marked/commit/1038c7c6a32161a9f73658b0cb3588fcd8c81a80))\n\n\n\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/markedjs/marked/releases/463679612/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
