@@ -7,7 +7,7 @@ about:
   latestVersion: "v18.4.0"
   latestRelease: "v18.4.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T19:06:12Z
+  collectedAt: 2026-12-02T23:34:33Z
 timeline:
   created: 2011-07-24
   lastCommit: 2026-11-30
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-11-30
   lastPrerelease: 
 popularity:
-  star: 37335
+  star: 37340
   watcher: 376
-  fork: 3869
+  fork: 3872
   release: 191
   contributor: 287
-  pullRequest: 2419
-  issue: 1708
+  pullRequest: 2422
+  issue: 1709
 language:
   TypeScript: 193862
   JavaScript: 186859
@@ -29,63 +29,63 @@ language:
 totalBytes: 511957
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 5
-    mergedPR: 62
-    openPR: 32
-    closedIssue: 6
-    openIssue: 6
+    mergedPR: 57
+    openPR: 36
+    closedIssue: 5
+    openIssue: 7
     commit: 70
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 8
     mergedPR: 105
-    openPR: 32
+    openPR: 36
     closedIssue: 8
-    openIssue: 8
+    openIssue: 9
     commit: 120
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 11
-    mergedPR: 134
-    openPR: 32
+    mergedPR: 132
+    openPR: 36
     closedIssue: 13
-    openIssue: 8
+    openIssue: 9
     commit: 156
   last180d:
-    since: 2026-06-04
-    release: 18
+    since: 2026-06-05
+    release: 17
     mergedPR: 201
-    openPR: 33
+    openPR: 37
     closedIssue: 25
-    openIssue: 10
+    openIssue: 11
     commit: 223
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 28
     mergedPR: 288
-    openPR: 33
+    openPR: 37
     closedIssue: 59
-    openIssue: 10
+    openIssue: 11
     commit: 320
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 49
-    mergedPR: 438
-    openPR: 33
-    closedIssue: 161
-    openIssue: 12
+    mergedPR: 437
+    openPR: 37
+    closedIssue: 160
+    openIssue: 13
     commit: 493
 total:
   release: 191
   mergedPR: 1897
-  openPR: 33
+  openPR: 37
   closedIssue: 1693
-  openIssue: 15
+  openIssue: 16
   commit: 3994
 ---
 path: /home/runner/.x-repo/github.com/markedjs/marked
-collectedAt: 2026-12-01T19:06:17Z
+collectedAt: 2026-12-02T23:34:36Z
 loc:
   Json:
     code: 21834
