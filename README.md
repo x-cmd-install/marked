@@ -14,14 +14,14 @@ x install marked
 
 ## Code insight
 
-Total: **41,662** lines of code across **437** files in the top 5 languages.
+Total: **41,711** lines of code across **439** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 21,798 | 0 | 0 | 8 |
 | JavaScript | 7,862 | 123 | 627 | 59 |
-| Html | 6,563 | 42 | 702 | 347 |
-| TypeScript | 4,543 | 695 | 531 | 18 |
+| Html | 6,610 | 42 | 702 | 349 |
+| TypeScript | 4,545 | 695 | 531 | 18 |
 | Css | 704 | 54 | 141 | 5 |
 
 ## OpenSSF Scorecard
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 37,357 · **Forks**: 3,914 · **Open issues**: 1,715 · **Contributors**: 300
+- **Stars**: 37,360 · **Forks**: 3,923 · **Open issues**: 1,715 · **Contributors**: 300
 
 ## Totals (cumulative)
 
-- **Releases**: 192 · **Merged PRs**: 1942 · **Open PRs**: 48 · **Closed issues**: 1695 · **Open issues**: 20 · **Commits**: 4059
+- **Releases**: 192 · **Merged PRs**: 1943 · **Open PRs**: 61 · **Closed issues**: 1695 · **Open issues**: 20 · **Commits**: 4060
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 4 | 77 | 45 | 7 | 11 | 120 |
-| last60d | 2026-10-13 | 7 | 136 | 47 | 10 | 13 | 177 |
-| 90d | 2026-09-13 | 10 | 166 | 47 | 14 | 13 | 208 |
-| last180d | 2026-06-15 | 18 | 240 | 48 | 27 | 15 | 282 |
-| 360d | 2025-12-17 | 29 | 329 | 48 | 57 | 15 | 382 |
-| last720d | 2024-12-22 | 49 | 479 | 48 | 162 | 17 | 553 |
+| 30d | 2026-11-13 | 4 | 77 | 58 | 6 | 11 | 92 |
+| last60d | 2026-10-14 | 7 | 137 | 60 | 9 | 13 | 175 |
+| 90d | 2026-09-14 | 10 | 166 | 60 | 14 | 13 | 206 |
+| last180d | 2026-06-16 | 18 | 241 | 61 | 27 | 15 | 281 |
+| 360d | 2025-12-18 | 29 | 329 | 61 | 57 | 15 | 380 |
+| last720d | 2024-12-23 | 49 | 477 | 61 | 161 | 17 | 554 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for marked lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:59:22Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:36:52Z._
