@@ -14,14 +14,14 @@ x install marked
 
 ## Code insight
 
-Total: **43,788** lines of code across **469** files in the top 5 languages.
+Total: **42,663** lines of code across **502** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 21,814 | 0 | 0 | 8 |
-| JavaScript | 8,535 | 149 | 689 | 64 |
-| Html | 7,692 | 45 | 708 | 374 |
-| TypeScript | 4,845 | 790 | 523 | 18 |
+| Json | 19,773 | 0 | 0 | 8 |
+| JavaScript | 8,958 | 151 | 720 | 65 |
+| Html | 8,019 | 45 | 708 | 406 |
+| TypeScript | 5,011 | 822 | 528 | 18 |
 | Css | 710 | 54 | 142 | 5 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v18.4.2` (2026-12-15)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 37,377 · **Forks**: 3,963 · **Open issues**: 1,724 · **Contributors**: 326
+- **Stars**: 37,378 · **Forks**: 3,970 · **Open issues**: 1,724 · **Contributors**: 332
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 2001 · **Open PRs**: 61 · **Closed issues**: 1700 · **Open issues**: 24 · **Commits**: 4176
+- **Releases**: 193 · **Merged PRs**: 2011 · **Open PRs**: 64 · **Closed issues**: 1702 · **Open issues**: 22 · **Commits**: 4186
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 105 | 59 | 9 | 14 | 195 |
-| last60d | 2026-10-22 | 8 | 182 | 60 | 14 | 16 | 270 |
-| 90d | 2026-09-22 | 11 | 219 | 60 | 17 | 17 | 313 |
-| last180d | 2026-06-24 | 19 | 295 | 61 | 30 | 18 | 394 |
-| 360d | 2025-12-26 | 30 | 386 | 61 | 62 | 19 | 494 |
-| last720d | 2024-12-31 | 50 | 533 | 61 | 163 | 21 | 666 |
+| 30d | 2026-11-22 | 4 | 113 | 63 | 9 | 12 | 205 |
+| last60d | 2026-10-23 | 8 | 189 | 64 | 16 | 14 | 280 |
+| 90d | 2026-09-23 | 10 | 229 | 64 | 19 | 15 | 323 |
+| last180d | 2026-06-25 | 19 | 304 | 64 | 32 | 16 | 404 |
+| 360d | 2025-12-27 | 30 | 396 | 64 | 63 | 17 | 504 |
+| last720d | 2025-01-01 | 50 | 543 | 64 | 165 | 19 | 676 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for marked lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:58:01Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:58:00Z._
