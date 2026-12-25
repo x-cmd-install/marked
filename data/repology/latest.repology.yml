@@ -3,9 +3,9 @@
   srcname: marked
   binname: marked
   visiblename: marked
-  version: 18.0.9
-  origversion: 18.0.9-1
-  status: outdated
+  version: 18.4.4
+  origversion: 18.4.4-1
+  status: newest
   summary: A markdown parser built for speed
   licenses:
     - MIT
@@ -14,8 +14,8 @@
   srcname: marked
   binname: marked
   visiblename: marked
-  version: 18.0.8
-  origversion: 18.0.8-1
+  version: 18.4.2
+  origversion: 18.4.2-1
   status: outdated
   summary: A markdown parser built for speed
   licenses:
@@ -23,7 +23,7 @@
 - repo: homebrew
   srcname: marked
   visiblename: marked
-  version: 18.3.0
+  version: 18.4.4
   origversion: null
   status: newest
   summary: Markdown parser and compiler built for speed
@@ -32,8 +32,8 @@
   srcname: marked
   binname: marked
   visiblename: marked
-  version: 18.0.3
-  origversion: 18.0.3-1
+  version: 18.4.2
+  origversion: 18.4.2-1
   status: outdated
   summary: A markdown parser built for speed
   licenses:
@@ -43,8 +43,8 @@
   srcname: marked
   binname: marked
   visiblename: marked
-  version: 18.0.3
-  origversion: 18.0.3-1
+  version: 18.4.3
+  origversion: 18.4.3-1
   status: outdated
   summary: A markdown parser built for speed
   licenses:
@@ -54,22 +54,17 @@
   srcname: marked
   binname: marked
   visiblename: marked
-  version: 18.0.9
-  origversion: 18.0.9-1
-  status: outdated
+  version: 18.4.4
+  origversion: 18.4.4-1
+  status: newest
   summary: A markdown parser built for speed
   licenses:
     - MIT
-- repo: fedora_44
-  subrepo: release
+- repo: epel_8
   srcname: marked
-  binnames:
-    - marked
-    - nodejs-marked
-    - js-marked
   visiblename: marked
-  version: 2.0.0
-  origversion: 2.0.0-13.fc44
+  version: 1.1.0
+  origversion: 1.1.0-3.el8
   status: outdated
   summary: A markdown parser for Node.js built for speed
   licenses:
@@ -88,35 +83,6 @@
     - MIT
   categories:
     - System Environment/Libraries
-  vulnerable: true
-- repo: epel_8
-  srcname: marked
-  visiblename: marked
-  version: 1.1.0
-  origversion: 1.1.0-3.el8
-  status: outdated
-  summary: A markdown parser for Node.js built for speed
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: marked
-  binnames:
-    - marked
-    - nodejs-marked
-    - js-marked
-  visiblename: marked
-  version: 2.0.0
-  origversion: 2.0.0-6.fc39
-  status: outdated
-  summary: A markdown parser for Node.js built for speed
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: fedora_40
   subrepo: release
@@ -186,6 +152,23 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: fedora_44
+  subrepo: release
+  srcname: marked
+  binnames:
+    - marked
+    - nodejs-marked
+    - js-marked
+  visiblename: marked
+  version: 2.0.0
+  origversion: 2.0.0-13.fc44
+  status: outdated
+  summary: A markdown parser for Node.js built for speed
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: fedora_45
   subrepo: release
   srcname: marked
@@ -219,18 +202,6 @@
     - MIT
   categories:
     - Unspecified
-  vulnerable: true
-- repo: parabola
-  subrepo: extra
-  srcname: marked
-  binname: marked
-  visiblename: marked
-  version: 18.0.0
-  origversion: 18.0.0-1
-  status: outdated
-  summary: A markdown parser built for speed
-  licenses:
-    - MIT
   vulnerable: true
 - repo: rosa_2019_1
   subrepo: contrib/release
