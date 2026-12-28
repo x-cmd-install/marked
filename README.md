@@ -14,14 +14,14 @@ x install marked
 
 ## Code insight
 
-Total: **44,079** lines of code across **524** files in the top 5 languages.
+Total: **47,263** lines of code across **557** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 19,774 | 0 | 0 | 8 |
-| JavaScript | 9,763 | 162 | 807 | 69 |
-| Html | 8,290 | 52 | 716 | 424 |
-| TypeScript | 5,343 | 897 | 563 | 18 |
+| Json | 19,775 | 0 | 0 | 8 |
+| JavaScript | 10,622 | 188 | 887 | 76 |
+| Html | 10,367 | 70 | 719 | 450 |
+| TypeScript | 5,590 | 986 | 587 | 18 |
 | Css | 717 | 55 | 142 | 5 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,36 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v18.4.4` (2026-12-22)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
-- **Stars**: 37,381 · **Forks**: 4,001 · **Open issues**: 1,727 · **Contributors**: 359
+- **Stars**: 37,383 · **Forks**: 4,021 · **Open issues**: 1,731 · **Contributors**: 377
 
 ## Totals (cumulative)
 
-- **Releases**: 195 · **Merged PRs**: 2051 · **Open PRs**: 59 · **Closed issues**: 1706 · **Open issues**: 21 · **Commits**: 4264
+- **Releases**: 195 · **Merged PRs**: 2084 · **Open PRs**: 56 · **Closed issues**: 1711 · **Open issues**: 20 · **Commits**: 4297
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 5 | 148 | 59 | 13 | 10 | 282 |
-| last60d | 2026-10-27 | 9 | 221 | 59 | 19 | 13 | 357 |
-| 90d | 2026-09-27 | 12 | 265 | 59 | 22 | 14 | 400 |
-| last180d | 2026-06-29 | 21 | 342 | 59 | 36 | 15 | 481 |
-| 360d | 2025-12-31 | 32 | 435 | 59 | 66 | 16 | 581 |
-| last720d | 2025-01-05 | 51 | 582 | 59 | 167 | 18 | 752 |
+| 30d | 2026-11-28 | 5 | 177 | 56 | 16 | 7 | 297 |
+| last60d | 2026-10-29 | 9 | 255 | 56 | 24 | 12 | 368 |
+| 90d | 2026-09-29 | 12 | 300 | 56 | 27 | 13 | 430 |
+| last180d | 2026-07-01 | 21 | 377 | 56 | 41 | 14 | 512 |
+| 360d | 2026-01-02 | 32 | 471 | 56 | 71 | 15 | 614 |
+| last720d | 2025-01-07 | 50 | 614 | 56 | 172 | 17 | 779 |
+
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/marked). **3** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `18.4.4` | ✅ latest |
+| Homebrew | `18.4.4` | ✅ latest |
+| Fedora rawhide | `2.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +83,4 @@ Install metadata for marked lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:19:11Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:02:17Z._
