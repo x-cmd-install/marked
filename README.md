@@ -14,12 +14,12 @@ x install marked
 
 ## Code insight
 
-Total: **47,263** lines of code across **557** files in the top 5 languages.
+Total: **47,329** lines of code across **557** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 19,775 | 0 | 0 | 8 |
-| JavaScript | 10,622 | 188 | 887 | 76 |
+| Json | 19,804 | 0 | 0 | 8 |
+| JavaScript | 10,659 | 189 | 894 | 76 |
 | Html | 10,367 | 70 | 719 | 450 |
 | TypeScript | 5,590 | 986 | 587 | 18 |
 | Css | 717 | 55 | 142 | 5 |
@@ -42,37 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v18.4.4` (2026-12-22)
-- **Last commit**: 2026-12-28
+- **Latest**: `v18.4.5` (2026-12-29)
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
-- **Stars**: 37,383 · **Forks**: 4,021 · **Open issues**: 1,731 · **Contributors**: 377
+- **Stars**: 37,390 · **Forks**: 4,030 · **Open issues**: 1,731 · **Contributors**: 378
 
 ## Totals (cumulative)
 
-- **Releases**: 195 · **Merged PRs**: 2084 · **Open PRs**: 56 · **Closed issues**: 1711 · **Open issues**: 20 · **Commits**: 4297
+- **Releases**: 196 · **Merged PRs**: 2089 · **Open PRs**: 64 · **Closed issues**: 1711 · **Open issues**: 20 · **Commits**: 4303
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 5 | 177 | 56 | 16 | 7 | 297 |
-| last60d | 2026-10-29 | 9 | 255 | 56 | 24 | 12 | 368 |
-| 90d | 2026-09-29 | 12 | 300 | 56 | 27 | 13 | 430 |
-| last180d | 2026-07-01 | 21 | 377 | 56 | 41 | 14 | 512 |
-| 360d | 2026-01-02 | 32 | 471 | 56 | 71 | 15 | 614 |
-| last720d | 2025-01-07 | 50 | 614 | 56 | 172 | 17 | 779 |
-
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/marked). **3** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `18.4.4` | ✅ latest |
-| Homebrew | `18.4.4` | ✅ latest |
-| Fedora rawhide | `2.0.0` | ⚠️ outdated |
+| 30d | 2026-11-29 | 6 | 180 | 64 | 16 | 7 | 303 |
+| last60d | 2026-10-30 | 10 | 260 | 64 | 24 | 12 | 374 |
+| 90d | 2026-09-30 | 13 | 302 | 64 | 26 | 13 | 436 |
+| last180d | 2026-07-02 | 22 | 381 | 64 | 41 | 14 | 518 |
+| 360d | 2026-01-03 | 33 | 476 | 64 | 71 | 15 | 620 |
+| last720d | 2025-01-08 | 51 | 619 | 64 | 171 | 17 | 785 |
 
 ## Improve this data
 
@@ -83,4 +73,4 @@ Install metadata for marked lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:02:17Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:45:39Z._
