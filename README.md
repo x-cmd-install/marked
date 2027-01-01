@@ -47,22 +47,32 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 37,389 · **Forks**: 4,044 · **Open issues**: 1,733 · **Contributors**: 383
+- **Stars**: 37,393 · **Forks**: 4,053 · **Open issues**: 1,734 · **Contributors**: 383
 
 ## Totals (cumulative)
 
-- **Releases**: 196 · **Merged PRs**: 2079 · **Open PRs**: 80 · **Closed issues**: 1712 · **Open issues**: 21 · **Commits**: 4312
+- **Releases**: 196 · **Merged PRs**: 2079 · **Open PRs**: 90 · **Closed issues**: 1712 · **Open issues**: 22 · **Commits**: 4312
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 5 | 187 | 79 | 17 | 8 | 312 |
-| last60d | 2026-11-01 | 10 | 246 | 80 | 25 | 12 | 383 |
-| 90d | 2026-10-02 | 13 | 290 | 80 | 27 | 14 | 445 |
-| last180d | 2026-07-04 | 22 | 371 | 80 | 42 | 15 | 527 |
-| 360d | 2026-01-05 | 33 | 466 | 80 | 71 | 16 | 629 |
-| last720d | 2025-01-10 | 51 | 609 | 80 | 171 | 18 | 794 |
+| 30d | 2026-12-02 | 5 | 184 | 89 | 16 | 9 | 312 |
+| last60d | 2026-11-02 | 10 | 241 | 90 | 24 | 13 | 383 |
+| 90d | 2026-10-03 | 13 | 290 | 90 | 27 | 15 | 445 |
+| last180d | 2026-07-05 | 22 | 371 | 90 | 42 | 16 | 527 |
+| 360d | 2026-01-06 | 33 | 466 | 90 | 70 | 17 | 629 |
+| last720d | 2025-01-11 | 51 | 609 | 90 | 171 | 19 | 794 |
+
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/marked). **4** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `18.4.5` | ✅ latest |
+| Homebrew | `18.4.5` | ✅ latest |
+| Fedora rawhide | `2.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +83,4 @@ Install metadata for marked lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:56:29Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:19:41Z._
