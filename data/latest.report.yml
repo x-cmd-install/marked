@@ -2,90 +2,90 @@ about:
   description: "A markdown parser and compiler. Built for speed."
   license: NOASSERTION
   homepage: https://marked.js.org
-  head: 91c6660
+  head: d499963
   archived: false
   latestVersion: "v18.4.5"
   latestRelease: "v18.4.5"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:19:30Z
+  collectedAt: 2027-01-02T06:51:26Z
 timeline:
   created: 2011-07-24
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-29
   lastRelease: 2026-12-29
   lastPrerelease: 
 popularity:
-  star: 37393
+  star: 37394
   watcher: 376
-  fork: 4053
+  fork: 4062
   release: 196
-  contributor: 383
-  pullRequest: 2698
+  contributor: 385
+  pullRequest: 2715
   issue: 1734
 language:
-  JavaScript: 355150
+  JavaScript: 357481
   TypeScript: 271472
   HTML: 186050
-totalBytes: 812672
+totalBytes: 815003
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 5
-    mergedPR: 184
-    openPR: 89
+    mergedPR: 186
+    openPR: 101
     closedIssue: 16
     openIssue: 9
-    commit: 312
+    commit: 315
   last60d:
-    since: 2026-11-02
-    release: 10
-    mergedPR: 241
-    openPR: 90
+    since: 2026-11-03
+    release: 9
+    mergedPR: 242
+    openPR: 102
     closedIssue: 24
     openIssue: 13
-    commit: 383
+    commit: 386
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 13
-    mergedPR: 290
-    openPR: 90
+    mergedPR: 293
+    openPR: 102
     closedIssue: 27
     openIssue: 15
-    commit: 445
+    commit: 448
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 22
-    mergedPR: 371
-    openPR: 90
+    mergedPR: 372
+    openPR: 102
     closedIssue: 42
     openIssue: 16
-    commit: 527
+    commit: 530
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 33
-    mergedPR: 466
-    openPR: 90
-    closedIssue: 70
+    mergedPR: 469
+    openPR: 102
+    closedIssue: 69
     openIssue: 17
-    commit: 629
+    commit: 632
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 51
-    mergedPR: 609
-    openPR: 90
+    mergedPR: 612
+    openPR: 102
     closedIssue: 171
     openIssue: 19
-    commit: 794
+    commit: 797
 total:
   release: 196
-  mergedPR: 2079
-  openPR: 90
+  mergedPR: 2082
+  openPR: 102
   closedIssue: 1712
   openIssue: 22
-  commit: 4312
+  commit: 4315
 ---
 path: /home/runner/.x-repo/github.com/markedjs/marked
-collectedAt: 2027-01-01T07:19:35Z
+collectedAt: 2027-01-02T06:51:31Z
 loc:
   Json:
     code: 19804
@@ -93,9 +93,9 @@ loc:
     blanks: 0
     files: 8
   JavaScript:
-    code: 10782
-    comments: 190
-    blanks: 908
+    code: 10862
+    comments: 192
+    blanks: 915
     files: 76
   Html:
     code: 10383
@@ -123,9 +123,9 @@ loc:
     blanks: 3448
     files: 464
 total:
-  code: 47782
-  comments: 10008
-  blanks: 5834
+  code: 47862
+  comments: 10010
+  blanks: 5841
   files: 1025
 ---
 date: "2026-11-30"
